@@ -1,7 +1,7 @@
 CMIP documentation is important and it is very useful to keep track of good resources. 
 
 ### Common Data Problems 
-[Data_gotchas] (https://www2.cisl.ucar.edu/sites/default/files/Data_gotchas.pdf) although this document is technically for CMIP5 there I suspect that this will helpful reminder for CMIP6 when we get around to processing.
+[Data_gotchas](https://www2.cisl.ucar.edu/sites/default/files/Data_gotchas.pdf) although this document is technically for CMIP5 there I suspect that this will helpful reminder for CMIP6 when we get around to processing.
 
 ### CMIP6 an Overview of Activities
 https://www.wcrp-climate.org/images/modelling/WGCM/WGCM20/documents/3b_Eyring_CMIP6Overview_WGCM_161101.pdf
